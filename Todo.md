@@ -4,3 +4,4 @@
 * Add trend test
 * Possibly rework default display for ordered factors
 * Allow the user to supply arbitrary Test and CI function
+* Add functions to combine / split tables
